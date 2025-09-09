@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Auth System - Level 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <div class="card" id="auth-card">
+      <div id="forms">
+        <form id="signup-form" class="auth-form">
+          <h2>Sign Up</h2>
+          <label>Email<input type="email" id="su-email" required></label>
+          <label>Password<input type="password" id="su-password" minlength="6" required></label>
+          <label>Confirm Password<input type="password" id="su-password2" minlength="6" required></label>
+          <button type="submit">Create Account</button>
+          <p class="switch">Already have an account? <a href="#" id="show-login">Login</a></p>
+        </form>
+
+        <form id="login-form" class="auth-form hidden">
+          <h2>Login</h2>
+          <label>Email<input type="email" id="li-email" required></label>
+          <label>Password<input type="password" id="li-password" required></label>
+          <button type="submit">Sign In</button>
+          <p class="switch">Don't have an account? <a href="#" id="show-signup">Sign up</a></p>
+        </form>
+      </div>
+
+      <div id="welcome" class="hidden">
+        <h2 id="welcome-msg"></h2>
+        <p id="user-email"></p>
+        <button id="logout-btn">Log out</button>
+      </div>
+      <p id="auth-feedback" class="feedback"></p>
+    </div>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>
